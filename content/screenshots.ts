@@ -12,9 +12,9 @@ export const screenshots: Record<string, Shot[]> = {
   "pay-in-4": [
     { src: "/apps/pay-in-4/how-it-works.webp", alt: "How it works: split an eligible purchase into 4 interest-free payments", width: 1206, height: 2622 },
     { src: "/apps/pay-in-4/setup.webp", alt: "Set up Pay in 4, step 1 of 3, with a four-payment schedule", width: 1206, height: 2622 },
-    { src: "/apps/pay-in-4/summary.webp", alt: "Pay in 4 summary showing available balance and active plans", width: 1206, height: 2622 },
-    { src: "/apps/pay-in-4/details.webp", alt: "Pay in 4 plan details with the payment schedule and recent activity", width: 1206, height: 2622 },
-    { src: "/apps/pay-in-4/eligible-purchases.webp", alt: "Eligible purchases that can be split into 4 payments", width: 1206, height: 2622 },
+    { src: "/apps/pay-in-4/summary.webp", alt: "Pay in 4 summary with the available balance and active plans", width: 1206, height: 2622 },
+    { src: "/apps/pay-in-4/details.webp", alt: "Pay in 4 plan details and payment schedule", width: 1206, height: 2622 },
+    { src: "/apps/pay-in-4/eligible-purchases.webp", alt: "Set up Pay in 4 on eligible purchases", width: 1206, height: 2622 },
   ],
   "compliance-testing": [
     { src: "/apps/compliance-testing/01.webp", alt: "Test Cases with a selection summary ring", width: 1179, height: 2556 },
