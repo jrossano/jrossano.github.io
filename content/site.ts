@@ -288,12 +288,14 @@ export const apps: AppCase[] = [
   {
     id: "irate",
     name: "iRate for iMessage",
+    note: "Independent project",
     technologies: ["Messages", "StoreKit"],
     body: "The iRate for iMessage app lets users express their ratings using fun stickers of popular emoji. The app uses Apple's Messages framework to extend the Message app, and Apple's StoreKit framework to enable in-app purchases. Emoji art supplied by EmojiOne.",
   },
   {
     id: "flappy-creeper",
     name: "Flappy Creeper",
+    note: "Independent project",
     technologies: ["SpriteKit"],
     body: "The Flappy Creeper app is my contribution to the Flappy Bird meme. I built this app for my sons, who are fans of the game Minecraft. It was built using Apple's Sprite Kit, a framework for creating 2D games.",
   },
