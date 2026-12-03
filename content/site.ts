@@ -202,6 +202,13 @@ export type AppCase = {
 
 export const apps: AppCase[] = [
   {
+    id: "fairdose",
+    name: "FairDose",
+    note: "Independent project",
+    technologies: ["Swift", "SwiftUI", "Apple Intelligence", "WidgetKit", "HealthKit"],
+    body: "FairDose is Joe's own iPhone and iPad app for logging GLP-1 medications like Mounjaro, Zepbound, Wegovy, and Ozempic. It logs doses, weight, and symptoms against the schedule each person sets, tracks injection sites, and shows clear charts of their progress. Quick log uses Apple Intelligence to fill in a dose from the user's own words or voice, all on the device. It also includes Home Screen and Lock Screen widgets, Apple Health support, a PDF report to share with a doctor, and English and Spanish. It's private by design, with no account, ads, or tracking, and the log stays on the iPhone.",
+  },
+  {
     id: "installment-loan",
     name: "Installment Loan",
     technologies: ["SwiftUI", "MVVM", "async/await", "actors", "VoiceOver", "Dynamic Type", "Dark Mode"],
@@ -281,12 +288,14 @@ export const apps: AppCase[] = [
   {
     id: "irate",
     name: "iRate for iMessage",
+    note: "Independent project",
     technologies: ["Messages", "StoreKit"],
     body: "The iRate for iMessage app lets users express their ratings using fun stickers of popular emoji. The app uses Apple's Messages framework to extend the Message app, and Apple's StoreKit framework to enable in-app purchases. Emoji art supplied by EmojiOne.",
   },
   {
     id: "flappy-creeper",
     name: "Flappy Creeper",
+    note: "Independent project",
     technologies: ["SpriteKit"],
     body: "The Flappy Creeper app is my contribution to the Flappy Bird meme. I built this app for my sons, who are fans of the game Minecraft. It was built using Apple's Sprite Kit, a framework for creating 2D games.",
   },

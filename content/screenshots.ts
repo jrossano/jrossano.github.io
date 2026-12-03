@@ -2,6 +2,13 @@
 export type Shot = { src: string; alt: string; width: number; height: number };
 
 export const screenshots: Record<string, Shot[]> = {
+  fairdose: [
+    { src: "/apps/fairdose/01.webp", alt: "Today", width: 1206, height: 2622 },
+    { src: "/apps/fairdose/02.webp", alt: "Log a dose", width: 1206, height: 2622 },
+    { src: "/apps/fairdose/03.webp", alt: "Quick log", width: 1206, height: 2622 },
+    { src: "/apps/fairdose/04.webp", alt: "Weight", width: 1206, height: 2622 },
+    { src: "/apps/fairdose/05.webp", alt: "Symptoms", width: 1206, height: 2622 },
+  ],
   "installment-loan": [
     { src: "/apps/installment-loan/payment-option.webp", alt: "Choose a 6-month or 12-month Chase Pay Monthly plan", width: 1206, height: 2622 },
     { src: "/apps/installment-loan/autopay.webp", alt: "Set up automatic payments for Chase Pay Monthly", width: 1206, height: 2622 },

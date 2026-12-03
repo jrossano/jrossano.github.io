@@ -16,7 +16,7 @@ export default function AppsPage() {
         <p className="font-mono text-xs uppercase tracking-[0.2em] text-sky">Projects</p>
         <h1 className="mt-3 text-4xl font-bold tracking-tight text-cloud md:text-5xl">More of Joe&apos;s Projects</h1>
         <p className="mt-4 text-sm leading-relaxed text-ash sm:text-base">
-          Some of the iOS apps Joe developed for JPMorganChase and for clients while working as a consultant with E-gineering.
+          Some of the apps Joe developed while working for JPMorganChase and E-gineering.
         </p>
       </div>
       <div className="mx-auto mt-10 grid max-w-4xl grid-cols-1 gap-5">
