@@ -202,6 +202,13 @@ export type AppCase = {
 
 export const apps: AppCase[] = [
   {
+    id: "fairdose",
+    name: "FairDose",
+    note: "Independent project",
+    technologies: ["Swift", "SwiftUI", "Apple Intelligence", "WidgetKit", "HealthKit"],
+    body: "FairDose is Joe's own iPhone and iPad app for logging GLP-1 medications like Mounjaro, Zepbound, Wegovy, and Ozempic. It logs doses, weight, and symptoms against the schedule each person sets, tracks injection sites, and shows clear charts of their progress. Quick log uses Apple Intelligence to fill in a dose from the user's own words or voice, all on the device. It also includes Home Screen and Lock Screen widgets, Apple Health support, a PDF report to share with a doctor, and English and Spanish. It's private by design, with no account, ads, or tracking, and the log stays on the iPhone.",
+  },
+  {
     id: "installment-loan",
     name: "Installment Loan",
     technologies: ["SwiftUI", "MVVM", "async/await", "actors", "VoiceOver", "Dynamic Type", "Dark Mode"],
