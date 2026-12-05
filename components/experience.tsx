@@ -43,11 +43,13 @@ export function Experience() {
           );
         })}
       </ol>
+      {/* /experience/ is unrouted. Rename app/_experience to app/experience, then uncomment.
       <p className="mt-8 text-center">
         <Link href="/experience/" className="text-lg font-medium text-sky hover:underline">
           See experience detail...
         </Link>
       </p>
+      */}
     </section>
   );
 }

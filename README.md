@@ -102,9 +102,17 @@ Contact is LinkedIn only. The resume phone number and email are not on the site.
 
 ## Pages
 
-- `/` Home
-- `/about/` Every resume role, competencies, the four additional published recommendations, certifications and education
-- `/apps/` The Weebly case studies, plus Portfolio and IRIS from the resume
-- `/blog/` Six posts, each with its own page under `/blog/<slug>/`
+Served, because the home page links to them (its own links, plus the nav and footer on that page):
+
+- `/` Home. Nav logo and footer logo.
+- `/apps/` and `/apps/#…` Projects section, “Read the case study” and “See more projects…”
+- `/testimonials/` Testimonials section, “See more testimonials…”
+- `/blog/<slug>/` Home blog section, each post title
+
+Not served. The source is still in the repo. A folder whose name starts with `_` is private in the App Router, so the static export has no page for it and the URL returns the site 404.
+
+- `/about/` is `app/_about`. Rename that folder to `app/about` to turn it back on. The home About card’s link to it is already commented out.
+- `/experience/` is `app/_experience`. Rename that folder to `app/experience` to turn it back on, then uncomment the “See experience detail…” link in `components/experience.tsx`.
+- `/blog/` (the index only) is `app/blog/_index/page.tsx`. Move that file back to `app/blog/page.tsx` to turn it back on, then uncomment the “Blog” link on each post. The post pages stay served.
 
 Featured recommendations on the home page are Hogan Lee (JPMorganChase), Patrick Lind (Eli Lilly), and James Schorey (Control Bionics). Barnabas Helmy, Dax Hafer, Rob Cadick, and Brian Van Pelt remain on About because they are on the current site.

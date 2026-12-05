@@ -38,6 +38,7 @@ export default function AppsPage() {
                   </p>
                 ) : null} */}
                 <p className="mt-3 text-sm leading-relaxed text-ash sm:text-base">{app.body}</p>
+                {/* bullets hidden per Joe, re-enable by uncommenting
                 {engagement ? (
                   <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-ash">
                     {engagement.bullets.map((bullet) => (
@@ -45,6 +46,7 @@ export default function AppsPage() {
                     ))}
                   </ul>
                 ) : null}
+                */}
                 <ul className="mt-4 flex flex-wrap gap-2">
                   {app.technologies.map((tech) => (
                     <li key={tech} className="rounded-full bg-midnight px-2.5 py-1 text-xs text-cloud">

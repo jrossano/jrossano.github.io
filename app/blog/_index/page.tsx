@@ -1,3 +1,5 @@
+// Unrouted on purpose. A folder starting with "_" is private, so Next.js does not serve /blog/.
+// Post pages at /blog/<slug>/ stay on. To turn the index back on, move this file to app/blog/page.tsx.
 import type { Metadata } from "next";
 import { BlogList } from "@/components/blog-list";
 
