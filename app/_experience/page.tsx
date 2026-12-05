@@ -1,3 +1,5 @@
+// Unrouted on purpose. A folder starting with "_" is private, so Next.js does not serve /experience/.
+// To turn it back on, rename app/_experience to app/experience.
 import type { Metadata } from "next";
 import { roleHeading, roles } from "@/content/experience";
 

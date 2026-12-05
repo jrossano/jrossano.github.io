@@ -1,3 +1,5 @@
+// Unrouted on purpose. A folder starting with "_" is private, so Next.js does not serve /about/.
+// To turn it back on, rename app/_about to app/about.
 import type { Metadata } from "next";
 import { Certifications } from "@/components/certifications";
 import { TestimonialList } from "@/components/testimonials";

@@ -56,9 +56,12 @@ export default async function BlogPostPage({ params }: Props) {
     <article className="px-4 pb-24 pt-32 sm:px-6">
       <div className="mx-auto max-w-4xl">
         <p className="font-mono text-xs uppercase tracking-[0.2em] text-sky">
+          {/* /blog/ is unrouted. Move app/blog/_index/page.tsx back to app/blog/page.tsx, then uncomment.
           <Link href="/blog/" className="hover:underline">
             Blog
           </Link>
+          */}
+          Blog
         </p>
         <h1 className="mt-3 text-4xl font-bold tracking-tight text-cloud md:text-5xl">{post.title}</h1>
         <p className="mt-4 font-mono text-xs uppercase tracking-wider text-ash">
