@@ -189,8 +189,8 @@ export const training = [
   {
     group: "Rutgers University",
     items: [
-      { name: "MS in Management", date: "May 1994" },
-      { name: "BA in Labor Studies", date: "May 1992" },
+      { name: "MS in Management" },
+      { name: "BA in Labor Studies" },
     ],
   },
 ] as const;
