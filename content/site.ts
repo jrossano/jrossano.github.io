@@ -26,7 +26,7 @@ export const aiNote = "I use GitHub Copilot in VS Code and Claude Opus in Xcode.
 export const competencies = [
   {
     title: "Architecture & Engineering Practices",
-    body: "Swift Concurrency (async/await, actors), MVVM/MVVM-C, Swift 6 migration & strict concurrency, Swift Package Manager & modularization, system design & API integration",
+    body: "Swift Concurrency (async/await, actors), MVVM/MVVM-C, MVI, Swift 6 migration & strict concurrency, Swift Package Manager & modularization, system design & API integration, Experience-Service APIs (BFF)",
   },
   {
     title: "Accessibility",
@@ -34,7 +34,7 @@ export const competencies = [
   },
   {
     title: "Engineering Excellence",
-    body: "Full SDLC, CI/build management, automated unit & UI testing (XCTest, Swift Testing), API contract testing (WireMock), secure coding, reusable design patterns",
+    body: "Full SDLC, CI/build management, automated unit & UI testing (XCTest, Swift Testing, Sage, ServerMock), API contract testing (WireMock, PactFlow), secure coding, reusable design patterns",
   },
   {
     title: "Team Development",
@@ -46,7 +46,7 @@ export const competencies = [
   },
   {
     title: "Stakeholder Management",
-    body: "Senior-level communication, proactive escalation, cross-functional coordination (Product, BA, QA, Ops, DCE, ADA)",
+    body: "Senior-level communication, proactive escalation, cross-functional coordination (Product, BA, QA, Ops, Design, Data & Analytics, ADA)",
   },
   {
     title: "Payments & FinTech",
@@ -54,7 +54,7 @@ export const competencies = [
   },
   {
     title: "AI-Assisted Engineering",
-    body: "GitHub Copilot, Claude Code, Windsurf AI, LLM Suite; responsible & secure AI adoption, engineering skill development, pattern reuse",
+    body: "GitHub Copilot, Claude Code, Cursor; responsible & secure AI adoption, engineering skill development, pattern reuse",
   },
 ] as const;
 
@@ -66,16 +66,20 @@ export const techStack = [
   "Swift 6",
   "MVVM",
   "MVVM-C",
+  "MVI",
   "Swift Package Manager",
   "Swift Testing",
   "UIKit",
   "VoiceOver",
   "Dynamic Type",
   "WireMock",
+  "PactFlow",
+  "Experience-Service APIs (BFF)",
   "Split / Harness",
   "Core Bluetooth",
   "GitHub Copilot",
   "Claude Code",
+  "Cursor",
   "AWS"
 ] as const;
 
@@ -212,14 +216,14 @@ export const apps: AppCase[] = [
     id: "installment-loan",
     name: "Installment Loan",
     technologies: ["SwiftUI", "MVVM", "async/await", "actors", "VoiceOver", "Dynamic Type", "Dark Mode"],
-    body: "Led development and maintenance of the Installment Loan Swift component powering financing in the Chase travel app. The app delivers one-time and automatic recurring payment flows, with redesigned loan-detail screens giving customers clear visibility into balances and payment schedules. It's built on a SwiftUI MVVM architecture using async/await and actor-based concurrency, with ADA-compliant screens supporting dynamic type, dark mode, and VoiceOver.",
+    body: "Led development and maintenance of the Installment Loan Swift component powering personal loan plans. The app delivers one-time and automatic recurring payment flows, with redesigned loan-detail screens giving customers clear visibility into balances and payment schedules. It's built on a SwiftUI MVVM architecture using async/await and actor-based concurrency, with ADA-compliant screens supporting dynamic type, dark mode, and VoiceOver.",
   },
   {
     id: "pay-in-4",
     name: "Pay in 4",
     featured: true,
-    technologies: ["MVVM-C", "MDS", "VoiceOver", "Dynamic Type", "Dark Mode", "ADA"],
-    body: "Led development and maintenance of the Pay in 4 Swift component in the Chase retail mobile app. The app delivers a Pay in 4 payment experience to tens of millions of customers, built on an MVVM-C architecture with pixel-perfect interfaces using MDS design-system components. It features a fully ADA-compliant VoiceOver experience along with dynamic type and dark mode support for vision-impaired customers.",
+    technologies: ["MVVM-C", "Design Systems", "VoiceOver", "Dynamic Type", "Dark Mode", "ADA"],
+    body: "Led development and maintenance of the Pay in 4 Swift component in the Chase retail mobile app. The app delivers a Pay in 4 payment experience to tens of millions of customers, built on an MVVM-C architecture with pixel-perfect interfaces using enterprise design-system components. It features a fully ADA-compliant VoiceOver experience along with dynamic type and dark mode support for vision-impaired customers.",
   },
   {
     id: "compliance-testing",
@@ -377,7 +381,7 @@ export const posts: BlogPost[] = [
 export const aiPrinciples = [
   {
     kicker: "Toolkit",
-    title: "GitHub Copilot, Claude Code, Windsurf AI, LLM Suite",
+    title: "GitHub Copilot, Claude Code, Cursor",
     body: "These are the tools named in Joe's AI-Assisted Engineering competency.",
   },
   {

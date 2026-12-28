@@ -52,14 +52,14 @@ export const knowledge: KnowledgeEntry[] = [
     id: "pay-in-4",
     title: "Pay in 4",
     chip: "Pay in 4",
-    keywords: ["pay in 4", "pay-in-4", "payin4", "mds", "mvvm-c", "retail mobile", "94 nps", "nps", "tens of millions"],
+    keywords: ["pay in 4", "pay-in-4", "payin4", "design systems", "mvvm-c", "retail mobile", "94 nps", "nps", "tens of millions"],
     answer: `${apps.find((app) => app.id === "pay-in-4")?.body} On the resume this is Lead iOS Engineer at JPMorganChase, January 2023 to present, in Atlanta. ${roles.find((role) => role.id === "pay-in-4")?.bullets.join(" ")}`,
   },
   {
     id: "installment-loan",
     title: "Installment Loan",
     chip: "Installment Loan",
-    keywords: ["installment", "installment loan", "chase travel", "recurring payment", "loan-detail", "loan detail", "swiftui mvvm"],
+    keywords: ["installment", "installment loan", "personal loan", "recurring payment", "loan-detail", "loan detail", "swiftui mvvm"],
     answer: `${apps.find((app) => app.id === "installment-loan")?.body} On the resume this is Lead iOS Engineer at JPMorganChase, November 2024 to present. ${roles.find((role) => role.id === "installment-loan")?.bullets.join(" ")}`,
   },
   {
@@ -82,7 +82,7 @@ export const knowledge: KnowledgeEntry[] = [
     id: "ai",
     title: "How Joe uses AI",
     chip: "How he uses AI",
-    keywords: ["ai", "copilot", "claude", "windsurf", "llm suite", "llm", "artificial intelligence", "responsible"],
+    keywords: ["ai", "copilot", "claude", "cursor", "llm", "artificial intelligence", "responsible"],
     answer: `Joe's AI-Assisted Engineering competency: "${competencies.find((item) => item.title === "AI-Assisted Engineering")?.body}." ${aiPrinciples.map((item) => `${item.title}: ${item.body}`).join(" ")} In his words: "${aiNote}"`,
   },
   {
@@ -177,7 +177,10 @@ export const knowledge: KnowledgeEntry[] = [
     title: "Training and education",
     keywords: ["education", "rutgers", "certification", "certified", "scrum", "aws", "degree", "training", "big nerd", "java"],
     answer: `Certifications and education from the resume: ${training
-      .map((group) => `${group.group}: ${group.items.join("; ")}`)
+      .map(
+        (group) =>
+          `${group.group}: ${group.items.map((item) => `${item.name} (${item.date})`).join("; ")}`,
+      )
       .join(". ")}.`,
   },
   {
