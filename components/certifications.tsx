@@ -22,9 +22,11 @@ export function Certifications() {
                     aria-hidden
                   />
                   <span>{item.name}</span>
-                  <span className="font-mono text-xs uppercase tracking-wider text-sky/80">
-                    {item.date}
-                  </span>
+                  {"date" in item && item.date ? (
+                    <span className="font-mono text-xs uppercase tracking-wider text-sky/80">
+                      {item.date}
+                    </span>
+                  ) : null}
                 </li>
               ))}
             </ul>

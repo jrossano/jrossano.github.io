@@ -179,7 +179,11 @@ export const knowledge: KnowledgeEntry[] = [
     answer: `Certifications and education from the resume: ${training
       .map(
         (group) =>
-          `${group.group}: ${group.items.map((item) => `${item.name} (${item.date})`).join("; ")}`,
+          `${group.group}: ${group.items
+            .map((item) =>
+              "date" in item && item.date ? `${item.name} (${item.date})` : item.name,
+            )
+            .join("; ")}`,
       )
       .join(". ")}.`,
   },
