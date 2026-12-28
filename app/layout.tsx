@@ -20,7 +20,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://jrossano.github.io"),
+  metadataBase: new URL("https://www.rossano.net"),
   title: {
     default: "Joe Rossano · Lead Software Engineer",
     template: "%s · Joe Rossano",

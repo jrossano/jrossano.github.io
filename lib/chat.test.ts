@@ -12,7 +12,7 @@ test("pay in 4 matches the case study and keeps the published NPS line", () => {
 
 test("installment loan does not get described as Pay in 4", () => {
   const answer = answerQuestion("How does Installment Loan work?");
-  assert.match(answer, /Chase travel app/);
+  assert.match(answer, /personal loan plans/);
   assert.doesNotMatch(answer, /MDS design-system/);
 });
 

@@ -28,9 +28,9 @@ export const roles: Role[] = [
     product: "Installment Loan",
     dates: "Nov 2024 – Present",
     summary:
-      "Led development and maintenance of the Installment Loan Swift component powering financing in the Chase travel app.",
+      "Led development and maintenance of the Installment Loan Swift component powering personal loan plans.",
     bullets: [
-      "Led development and maintenance of the Installment Loan Swift component powering financing in the Chase travel app.",
+      "Led development and maintenance of the Installment Loan Swift component powering personal loan plans.",
       "Designed and delivered the one-time payment flow end to end, integrating payment options, validation, and add-payment experience-service APIs.",
       "Launched automatic (recurring) payments and redesigned loan-detail screens, giving customers clearer visibility into balances and payment schedules.",
       "Championed a SwiftUI MVVM architecture with async/await and actor-based concurrency, authoring the code design patterns and view conventions later adopted team-wide.",
@@ -53,11 +53,11 @@ export const roles: Role[] = [
     bullets: [
       "Led development and maintenance of the Pay in 4 Swift component in the Chase retail mobile app.",
       "Delivered the Pay in 4 experience to tens of millions of customers as a core engineer on a distributed team, achieving a 94 NPS on an MVVM-C architecture.",
-      "Built pixel-perfect interfaces with MDS design-system components and instrumented analytics across all screen and action events.",
+      "Built pixel-perfect interfaces with enterprise design-system components and instrumented analytics across all screen and action events.",
       "Engineered a fully ADA-compliant VoiceOver experience for vision-impaired customers.",
       "Drove the codebase migration to Swift 6, enabling strict concurrency, adopting actor isolation, and eliminating hundreds of compiler warnings.",
       "Implemented API error handling and knock-out content flows (ineligible, past-due, and bankruptcy/collections) across loan setup and management user flows.",
-      "Refactored deep-link routing and added dynamic type and dark mode support while migrating to the updated MDS component library.",
+      "Refactored deep-link routing and added dynamic type and dark mode support while migrating to the updated enterprise design-system component library.",
       "Strengthened framework stability and release quality through XCTest unit tests and automated Sage UI test suites.",
       "Used Split (now Harness) for feature flagging and A/B testing, enabling controlled rollouts and experimentation across the Pay in 4 experience.",
     ],
