@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Screenshots } from "@/components/screenshots";
 import { engagements } from "@/content/engagements";
 import { screenshots } from "@/content/screenshots";
-import { apps } from "@/content/site";
+import { appsForPage } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Projects",
@@ -20,7 +20,7 @@ export default function AppsPage() {
         </p>
       </div>
       <div className="mx-auto mt-10 grid max-w-4xl grid-cols-1 gap-5">
-        {apps.map((app) => {
+        {appsForPage.map((app) => {
           const engagement = engagements[app.id];
           const shots = screenshots[app.id] ?? [];
           return (

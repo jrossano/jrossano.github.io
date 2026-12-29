@@ -9,6 +9,7 @@ import {
   aiNote,
   aiPrinciples,
   apps,
+  appsForPage,
   competencies,
   posts,
   profile,
@@ -205,7 +206,7 @@ export const knowledge: KnowledgeEntry[] = [
     id: "apps",
     title: "Apps",
     keywords: ["apps", "case study", "case studies", "projects", "portfolio", "which apps", "flappy", "dashboard", "viper", "woodblock", "pointillize", "music viewer", "agile roadmap", "irate", "tech-xpert", "rsq"],
-    answer: `The Apps page keeps every case study from the current site, in the published order: ${apps
+    answer: `The Apps page keeps every case study from the current site, in the published order: ${appsForPage
       .map((app) => app.name)
       .join(", ")}. Ask about one by name for the write-up. Gallery images from the Weebly Apps page are on this site. Portfolio and IRIS are resume projects for Cook Medical Group and were not on that page.`,
   },
