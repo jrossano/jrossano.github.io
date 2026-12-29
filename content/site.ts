@@ -325,6 +325,31 @@ export const apps: AppCase[] = [
   // },
 ];
 
+/** Display order for /apps/ only. Homepage featured projects still use `apps.filter(featured)`. */
+export const appsPageOrder = [
+  "pay-in-4",
+  "installment-loan",
+  "neuronode",
+  "compliance-testing",
+  "filter-monitor",
+  "puck",
+  "rsq-mobile",
+  "tech-xpert",
+  "woodblockify",
+  "pointillize",
+  "fairdose",
+  "irate",
+  "flappy-creeper",
+] as const;
+
+export const appsForPage: AppCase[] = appsPageOrder.map((id) => {
+  const app = apps.find((item) => item.id === id);
+  if (!app) {
+    throw new Error(`appsPageOrder references missing app id: ${id}`);
+  }
+  return app;
+});
+
 export type BlogPost = {
   id: string;
   title: string;
