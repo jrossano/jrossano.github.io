@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Screenshots } from "@/components/screenshots";
-import { appsPageChips } from "@/content/apps-page-chips";
 import { engagements } from "@/content/engagements";
 import { screenshots } from "@/content/screenshots";
 import { apps } from "@/content/site";
@@ -49,7 +48,7 @@ export default function AppsPage() {
                 ) : null}
                 */}
                 <ul className="mt-4 flex flex-wrap gap-2">
-                  {(appsPageChips[app.id] ?? app.technologies).map((tech) => (
+                  {app.technologies.map((tech) => (
                     <li key={tech} className="rounded-full bg-midnight px-2.5 py-1 text-xs text-cloud">
                       {tech}
                     </li>
