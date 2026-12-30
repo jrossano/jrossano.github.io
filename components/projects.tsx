@@ -29,9 +29,6 @@ export function Projects() {
                   </li>
                 ))}
               </ul>
-              <Link href={`/apps/#${app.id}`} className="mt-6 text-sm font-medium text-sky hover:underline">
-                Read the case study
-              </Link>
             </div>
           </article>
         ))}

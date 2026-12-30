@@ -14,10 +14,10 @@ export const profile = {
   fairdoseSummary: "A privacy-first iOS GLP-1 injection tracker currently in development.",
   fairdoseDescription: "Track your doses, weight, and symptoms, and keep your medication schedule with reminders.",
   eyebrow: "Joe Rossano, Lead Software Engineer",
-  headlineLead: "Over 25 years writing software and leading teams.",
+  headlineLead: "Over 25 years building software and leading teams.",
   headlineAccent:
     "Native iOS since 2012. Leading iOS development for Pay in 4 and Installment Loan projects at JPMorganChase.",
-  bio: "Lead Software Engineer with over 25 years of experience writing software and leading teams, having served as a Lead Software Engineer, Application Architect, and Scrum Master. Specializing in the design and development of native iOS apps since 2012, with a track record of shipping customer-facing features at scale, championing modern Swift practices, and mentoring high-performing teams. I currently lead iOS engineering on Pay in 4 and Installment Loan projects at JPMorganChase, reaching tens of millions of customers with a 94 NPS.",
+  bio: "Lead Software Engineer with over 25 years of experience building software and leading teams, having served as a Lead Software Engineer, Application Architect, and Scrum Master. Specializing in the design and development of native iOS apps since 2012, with a track record of shipping customer-facing features at scale, championing modern Swift practices, and mentoring high-performing teams. I currently lead iOS engineering on Pay in 4 and Installment Loan projects at JPMorganChase, reaching tens of millions of customers with a 94 NPS.",
 } as const;
 
 /** A short first-person line Joe supplied. He expects to rewrite it. */
@@ -26,7 +26,7 @@ export const aiNote = "I use GitHub Copilot in VS Code and Claude Opus in Xcode.
 export const competencies = [
   {
     title: "Architecture & Engineering Practices",
-    body: "Swift Concurrency (async/await, actors), MVVM/MVVM-C, MVI, Swift 6 migration & strict concurrency, Swift Package Manager & modularization, system design & API integration, Experience-Service APIs (BFF)",
+    body: "Swift Concurrency (async/await, actors), MVVM/MVVM-C, Swift 6 migration & strict concurrency, Swift Package Manager & modularization, system design & API integration, Experience-Service APIs (BFF)",
   },
   {
     title: "Accessibility",
@@ -66,7 +66,6 @@ export const techStack = [
   "Swift 6",
   "MVVM",
   "MVVM-C",
-  "MVI",
   "Swift Package Manager",
   "Swift Testing",
   "UIKit",

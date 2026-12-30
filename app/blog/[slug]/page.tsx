@@ -65,8 +65,6 @@ export default async function BlogPostPage({ params }: Props) {
         </p>
         <h1 className="mt-3 text-4xl font-bold tracking-tight text-cloud md:text-5xl">{post.title}</h1>
         <p className="mt-4 font-mono text-xs uppercase tracking-wider text-ash">
-          <time dateTime={post.iso}>{post.date}</time>
-          <span aria-hidden="true"> · </span>
           <span>{minutes}</span>
         </p>
         <div className="mt-8">
