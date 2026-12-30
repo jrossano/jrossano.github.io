@@ -308,12 +308,13 @@ export const apps: AppCase[] = [
   //   technologies: ["PDF Kit"],
   //   body: "This Mac app is part of an onstage digital music stand system for performing ensembles, which eliminates the need for paper copies. Musicians use a foot pedal to traverse a setlist and advance through each song. It uses Apple's PDF Kit framework to display sheet music and song lyrics.",
   // },
-  {
-    id: "tech-xpert",
-    name: "Tech-Xpert",
-    technologies: ["RestKit", "Active Directory", "Message UI", "URL Schemes", "ZBar SDK"],
-    body: "This app was developed for a healthcare technology management company. It is used by service technicians to locate and access specific technical expertise within the organization. It uses Apple's Message UI framework and URL Schemes to enable communication by email, text, phone, and FaceTime.",
-  },
+  // Hidden from /apps/ — uncomment to show Tech-Xpert again
+  // {
+  //   id: "tech-xpert",
+  //   name: "Tech-Xpert",
+  //   technologies: ["RestKit", "Active Directory", "Message UI", "URL Schemes", "ZBar SDK"],
+  //   body: "This app was developed for a healthcare technology management company. It is used by service technicians to locate and access specific technical expertise within the organization. It uses Apple's Message UI framework and URL Schemes to enable communication by email, text, phone, and FaceTime.",
+  // },
   {
     id: "pointillize",
     name: "Pointillize Yourself",
@@ -398,7 +399,8 @@ export const appsPageOrder = [
   "filter-monitor",
   "puck",
   "rsq-mobile",
-  "tech-xpert",
+  // Hidden from /apps/ — uncomment to show Tech-Xpert again
+  // "tech-xpert",
   "woodblockify",
   "pointillize",
   "fairdose",

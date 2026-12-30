@@ -72,13 +72,14 @@ export const screenshots: Record<string, Shot[]> = {
     { src: "/apps/music-viewer/04.webp", alt: 'Music Viewer screenshot 4', width: 665, height: 800 },
     { src: "/apps/music-viewer/05.webp", alt: 'Music Viewer screenshot 5', width: 665, height: 800 },
   ],
-  "tech-xpert": [
-    { src: "/apps/tech-xpert/01.webp", alt: 'Tech-Xpert screenshot 1', width: 450, height: 800 },
-    { src: "/apps/tech-xpert/02.webp", alt: 'Tech-Xpert screenshot 2', width: 450, height: 800 },
-    { src: "/apps/tech-xpert/03.webp", alt: 'Tech-Xpert screenshot 3', width: 450, height: 800 },
-    { src: "/apps/tech-xpert/04.webp", alt: 'Tech-Xpert screenshot 4', width: 450, height: 800 },
-    { src: "/apps/tech-xpert/05.webp", alt: 'Tech-Xpert screenshot 5', width: 450, height: 800 },
-  ],
+  // Hidden from /apps/ — uncomment to show Tech-Xpert again
+  // "tech-xpert": [
+  //   { src: "/apps/tech-xpert/01.webp", alt: 'Tech-Xpert screenshot 1', width: 450, height: 800 },
+  //   { src: "/apps/tech-xpert/02.webp", alt: 'Tech-Xpert screenshot 2', width: 450, height: 800 },
+  //   { src: "/apps/tech-xpert/03.webp", alt: 'Tech-Xpert screenshot 3', width: 450, height: 800 },
+  //   { src: "/apps/tech-xpert/04.webp", alt: 'Tech-Xpert screenshot 4', width: 450, height: 800 },
+  //   { src: "/apps/tech-xpert/05.webp", alt: 'Tech-Xpert screenshot 5', width: 450, height: 800 },
+  // ],
   "pointillize": [
     { src: "/apps/pointillize/01.webp", alt: 'Pointillize Yourself screenshot 1', width: 600, height: 800 },
     { src: "/apps/pointillize/02.webp", alt: 'Pointillize Yourself screenshot 2', width: 600, height: 800 },
