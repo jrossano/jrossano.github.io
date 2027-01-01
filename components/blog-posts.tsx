@@ -7,10 +7,7 @@ export function BlogPosts() {
         {posts.map((post) => (
         <li key={post.id}>
           <article className="panel h-full p-5 sm:p-6">
-            <time dateTime={post.iso} className="font-mono text-xs uppercase tracking-wider text-sky">
-              {post.date}
-            </time>
-            <h3 className="mt-2 text-xl font-bold text-cloud">
+            <h3 className="text-xl font-bold text-cloud">
               <Link href={`/blog/${post.id}/`} className="hover:text-sky">
                 {post.title}
               </Link>
